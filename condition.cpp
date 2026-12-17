@@ -47,22 +47,42 @@
 
 // }
 
-#include <iostream>
+// #include <iostream>
+// using namespace std;
+
+// int main() {
+//     char ch;
+//     cout << "Enter an English alphabet character: ";
+//     cin >> ch;
+
+//     if (!((ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z'))) {
+//         cout << ch << " is not an alphabet letter.";
+//     } else if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+//                ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U') {
+//         cout << ch << " is a Vowel." ;
+//     } else {
+//         cout << ch << " is a Consonant." ;
+//     }
+
+//     return 0;
+// }
+
+#include<iostream>
 using namespace std;
-
-int main() {
-    char ch;
-    cout << "Enter an English alphabet character: ";
-    cin >> ch;
-
-    if (!((ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z'))) {
-        cout << ch << " is not an alphabet letter.";
-    } else if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
-               ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U') {
-        cout << ch << " is a Vowel." ;
-    } else {
-        cout << ch << " is a Consonant." ;
+int main(){
+    int a,b,c,sum;
+    cout<<"Enter the angle of a =";
+    cin>>a;
+    cout<<"Enter the angle of b=";
+    cin>>b;
+    cout<<"Enter the angle of c=";
+    cin>>c;
+    sum=a+b+c;
+    if(sum=180 && a>0,b>0,c>0)
+    {
+        cout<<"The angle entered by user forms a triangle";
     }
-
-    return 0;
+    else{
+        cout<<"Angle enter by user does not form triangle";
+    }
 }
