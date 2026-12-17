@@ -16,18 +16,33 @@
     // }
 // }
 
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int a;
+//     cout<<"Enter the value of a =";
+//     cin>>a;
+//     if(a % 5==0 && a % 11==0)
+//     {
+//         cout<<"The number is divisible by both 5 and 11";
+//     }
+//     else{
+//         cout<<"number is not divisible";
+//     }
+// }
+
 #include<iostream>
 using namespace std;
-
 int main(){
-    int a;
-    cout<<"Enter the value of a =";
-    cin>>a;
-    if(a % 5==0 && a % 11==0)
-    {
-        cout<<"The number is divisible by both 5 and 11";
+    int age;
+    cout<<"Enter the age of voter";
+    cin>>age;
+    if(age>18 && age<=100){
+        cout<<"person is eligible for voting";
     }
     else{
-        cout<<"number is not divisible";
+        cout<<"person is not eligible for vote ";
     }
+
 }
