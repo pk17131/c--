@@ -32,17 +32,37 @@
 //     }
 // }
 
-#include<iostream>
+// #include<iostream>
+// using namespace std;
+// int main(){
+//     int age;
+//     cout<<"Enter the age of voter";
+//     cin>>age;
+//     if(age>18 && age<=100){
+//         cout<<"person is eligible for voting";
+//     }
+//     else{
+//         cout<<"person is not eligible for vote ";
+//     }
+
+// }
+
+#include <iostream>
 using namespace std;
-int main(){
-    int age;
-    cout<<"Enter the age of voter";
-    cin>>age;
-    if(age>18 && age<=100){
-        cout<<"person is eligible for voting";
-    }
-    else{
-        cout<<"person is not eligible for vote ";
+
+int main() {
+    char ch;
+    cout << "Enter an English alphabet character: ";
+    cin >> ch;
+
+    if (!((ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z'))) {
+        cout << ch << " is not an alphabet letter.";
+    } else if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+               ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U') {
+        cout << ch << " is a Vowel." ;
+    } else {
+        cout << ch << " is a Consonant." ;
     }
 
+    return 0;
 }
